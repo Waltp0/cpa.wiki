@@ -15,6 +15,14 @@ Some of the popular languages that Data Scientists use are:
 |Azure Databricks|
 |Azure Datalake|
 
+|Data Science Tools|
+|------------------|
+|Anaconda|
+|Jupyter Notebooks|
+|R Studio|
+|Spyder|
+|Zeppelin|
+
 ###Below are a few examples of evaluating arithmetic expressions in Python
 
 x=3
