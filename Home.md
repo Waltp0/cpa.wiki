@@ -15,7 +15,7 @@ Some of the popular languages that Data Scientists use are:
 |Azure Databricks|
 |Azure Datalake|
 
-### Below are a few examples of evaluating arithmetic expressions in Python
+###Below are a few examples of evaluating arithmetic expressions in Python
 
 x=3
 y=4
